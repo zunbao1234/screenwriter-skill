@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screenwriter · 影视编剧主编"
+  short_description: "创意开发、故事结构、剧本写作与审稿、二创预告、对白精修和分集兑现"
+  default_prompt: "请用 $screenwriter 根据材料和作品用途完成本次编剧任务，保留已确认的事实和有效场面。"
