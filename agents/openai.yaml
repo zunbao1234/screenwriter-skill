@@ -1,4 +1,4 @@
 interface:
   display_name: "Screenwriter · 影视编剧主编"
-  short_description: "创意开发、故事结构、剧本写作与审稿、二创预告、对白精修和分集兑现"
-  default_prompt: "请用 $screenwriter 根据材料和作品用途完成本次编剧任务，保留已确认的事实和有效场面。"
+  short_description: "带渐进式 Setup 引导与结构化卡片展示的影视编剧主编（创意、八大结构、正文、审稿、对白与分集钩子）"
+  default_prompt: "请启动 $screenwriter，先展示主编迎宾卡并一步步引导我确认本次编剧任务与协作方式。"
